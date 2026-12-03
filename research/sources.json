@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名・NAPを別途確認。CSVは電話・店名一致で照合済み",
+    "csvName": "高瀬川 槇｜和食と海鮮 京都河原町",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "月曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "火曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "水曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "木曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "金曜日の営業時間": "11:30-14:00, 18:00-21:00",
+      "土曜日の営業時間": "11:30-14:00, 18:00-21:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=8238199842037763705",
+    "method": "Google Maps public name and NAP directly verified in browser"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8238199842037763705",
+    "https://taimeshi-maki.com/",
+    "https://restaurant.ikyu.com/118045",
+    "https://www.instagram.com/takasegawa_maki/"
+  ],
+  "photoSource": {
+    "folder": "1xvPctPgC0c2NJph0Ui70SEgvDcuNI-zz",
+    "hero": {
+      "driveId": "1Yy9uqp9VCJ8CNsOWVwTMcDvs0AR7YlJo",
+      "title": "AFDF3E6F-7250-4A9B-8FC9-B7344C11E819.jpeg",
+      "width": 1108,
+      "height": 1477
+    },
+    "detail": {
+      "driveId": "1G0rAwaXdYmJq3lNgA5vkrS-Ua30b_xlA",
+      "title": "368EA3B3-FEB6-43C7-B6C9-AB57383C0D78.jpeg",
+      "width": 1108,
+      "height": 1476
+    }
+  },
+  "omissions": [
+    "系列金閣寺・寺町・松山店舗とメニューを混ぜない。",
+    "年末年始の昼御膳・御重休止は年記載なし。通年の固定メニューとは区別し、該当日の予約で要確認。",
+    "通常営業時間はGoogle CSVを優先し日英で統一。祝日・臨時変更は来店前に予約先で確認。",
+    "公式の年末年始案内は対象年が明示されていないため日付の掲載を省略。"
+  ],
+  "instagramDirectProfileVerified": true
+}
